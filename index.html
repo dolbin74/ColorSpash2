@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<header>
+    <h1>Color Splash</h1>
+<link rel="stylesheet" href="css/style.css">
+
+    <p class="tagline">Powered by CreativeCollab</p>
+    <p>Where artists connect, collaborate, and showcase their craft.</p>
+
+    <div class="header-buttons">
+        <button class="header-btn">My Profile</button>
+        <button class="header-btn">Login</button>
+    </div>
+</header>
+<body>
+
+
+<div class="layout">
+
+    <!-- LEFT SIDEBAR -->
+    <aside class="sidebar">
+        <h3>Art Types</h3>
+        <ul id="artTypeList"></ul>
+
+        <h3>Filters</h3>
+
+        <label>Type of Art:</label>
+        <select id="filterType">
+            <option value="">All</option>
+        </select>
+
+        <label>State:</label>
+        <select id="filterState">
+            <option value="">All</option>
+            <option>WA</option>
+            <option>CA</option>
+            <option>NY</option>
+            <option>TX</option>
+        </select>
+
+        <label>Last Posted:</label>
+        <select id="filterPosted">
+            <option value="">Any time</option>
+            <option value="7">Last 7 days</option>
+            <option value="30">Last 30 days</option>
+            <option value="365">Last year</option>
+        </select>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main>
+        <nav class="top-bar">
+            <input type="text" id="searchInput" placeholder="Search by name, company, or art type...">
+            <button id="createProfileBtn">Create Profile</button>
+        </nav>
+
+        <h2>Featured Artists</h2>
+
+        <div id="artistGrid" class="artist-grid"></div>
+    </main>
+
+</div>
+
+<footer>
+    <p>© 2026 CreativeCollab – Built for creators everywhere.</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
